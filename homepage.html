@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="homepage.css" />
+    <title>chloris décoration</title>
+  </head>
+  <body>
+    <header>
+      <h1>chloris décoration</h1>
+      <p>citation</p>
+      <img src="logo.png" class="logo" />
+    </header>
+    <section class="menu">
+      <menu>
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>4</button>
+      </menu>
+    </section>
+    <section class="image_defile">
+      <!-- Boutons radio pour choisir l’image -->
+      <input
+        type="radio"
+        name="slider"
+        id="slide1"
+        checked
+        aria-label="Image 1"
+      />
+      <input type="radio" name="slider" id="slide2" aria-label="Image 2" />
+      <input type="radio" name="slider" id="slide3" aria-label="Image 3" />
+
+      <!-- Zone d’affichage -->
+      <div class="slider-viewport">
+        <div class="slider-content">
+          <img src="img1.jpg" alt="Image 1" />
+          <img src="img2.jpg" alt="Image 2" />
+          <img src="img3.jpg" alt="Image 3" />
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

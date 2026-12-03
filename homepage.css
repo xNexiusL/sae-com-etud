@@ -1,0 +1,14 @@
+html {
+  background-color: aqua;
+}
+header img {
+  width: 5rem;
+  height: 5rem;
+}
+h1 {
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  color: goldenrod;
+}
+header {
+  background-color: fuchsia;
+}
